@@ -1,0 +1,1 @@
+export default function Footer({en=false}){return <footer className="footer"><div className="wrap"><span>© {new Date().getFullYear()} Brayan Arias.</span><a href="#home">{en ? "Back to top ↑" : "Volver al inicio ↑"}</a><span>{en ? "Designed to explore." : "Diseñado para explorar."}</span></div></footer>}
